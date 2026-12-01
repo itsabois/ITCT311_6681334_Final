@@ -13,5 +13,6 @@ Due to GitHub's file size limits, the complete Blender project archive (`6681334
 
 ## Project Overview & Credits
 * **Animation:** Solo project — all character and scene animations created by me.
-* **Character & Weapon ("Akira"):** Original character (OC) designed, modeled, and textured by me, using the *Crushane* low-poly character class on YouTube as workflow guidance.
+* **Character & Weapon ("Akira"):** Original character (OC) designed, modeled, and textured by me, using the *Crushane* low-poly character class on YouTube as workflow guidance. The Character also have a bone for controlling faces expression and hair foe bend follow-throgh.
 * **Environment & Composition:** Base 3D environment models sourced from Sketchfab; all textures were modified, assets duplicated/rearranged, and the full scene layout and composition were built by me.
+* **Effect:** There is 2 effects used in this animation which are geometry Water and inflow Fire&Smoke.
