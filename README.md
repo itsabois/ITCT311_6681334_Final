@@ -1,5 +1,4 @@
-# ITCT311_6681334_Final
-# 6681334 MUIC CT program
+# ITCT311_6681334_Final 6681334 MUIC CT program
 
 Solo final 3D animation project submission for ITCT311, created in Blender.
 
